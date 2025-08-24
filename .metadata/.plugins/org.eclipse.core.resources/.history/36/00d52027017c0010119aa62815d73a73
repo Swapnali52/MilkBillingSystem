@@ -1,0 +1,5 @@
+package com.milkbilling.model;
+
+public class Organization {
+
+}

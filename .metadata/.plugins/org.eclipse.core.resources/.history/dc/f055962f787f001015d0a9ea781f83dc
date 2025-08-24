@@ -1,0 +1,5 @@
+package com.milkbilling.dao;
+
+public class MilkRecordDao {
+
+}

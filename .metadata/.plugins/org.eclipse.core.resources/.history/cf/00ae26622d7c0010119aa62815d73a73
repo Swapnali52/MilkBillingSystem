@@ -1,0 +1,51 @@
+package com.milkbilling.model;
+
+public class RateTable {
+	
+	private int id;
+	private double fat;
+	private double rate;
+	private double snf;
+	public int getId() {
+		return id;
+	}
+	public void setId(int id) {
+		this.id = id;
+	}
+	public double getFat() {
+		return fat;
+	}
+	public void setFat(double fat) {
+		this.fat = fat;
+	}
+	public double getRate() {
+		return rate;
+	}
+	public void setRate(double rate) {
+		this.rate = rate;
+	}
+	public double getSnf() {
+		return snf;
+	}
+	public void setSnf(double snf) {
+		this.snf = snf;
+	}
+	@Override
+	public String toString() {
+		return "RateTable [id=" + id + ", fat=" + fat + ", rate=" + rate + ", snf=" + snf + "]";
+	}
+	public RateTable(int id, double fat, double rate, double snf) {
+		super();
+		this.id = id;
+		this.fat = fat;
+		this.rate = rate;
+		this.snf = snf;
+	}
+	public RateTable() {
+		super();
+		// TODO Auto-generated constructor stub
+	}
+	
+	
+
+}

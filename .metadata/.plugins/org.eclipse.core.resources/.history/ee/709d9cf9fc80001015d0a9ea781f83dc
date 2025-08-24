@@ -1,0 +1,9 @@
+package com.milkbilling.dao;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+import com.milkbilling.model.RateTable;
+
+@Repository
+public interface RateTableDao extends JpaRepository<RateTable, Integer> {
+}

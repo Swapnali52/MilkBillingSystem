@@ -1,0 +1,49 @@
+package com.milkbilling.dao;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+
+import com.milkbilling.model.Secretary;
+
+import jakarta.persistence.EntityManager;
+import jakarta.persistence.TypedQuery;
+import jakarta.transaction.Transactional;
+
+@Repository
+@Transactional
+public class SecretaryDao {
+
+    @Autowired
+    private EntityManager entityManager;
+
+    // Save Secretary
+    public void saveSecretary(Secretary secretary) {
+        entityManager.persist(secretary);
+    }
+
+    // Get All Secretaries
+    public List<Secretary> getAllSecretaries() {
+        TypedQuery<Secretary> query = entityManager.createQuery("FROM Secretary", Secretary.class);
+        return query.getResultList();
+    }
+
+    // Get Secretary By ID
+    public Secretary getSecretaryById(int id) {
+        return entityManager.find(Secretary.class, id);
+    }
+
+    // Update Secretary
+    public void updateSecretary(Secretary secretary) {
+        entityManager.merge(secretary);
+    }
+
+    // Delete Secretary
+    public void deleteSecretary(int id) {
+        Secretary secretary = entityManager.find(Secretary.class, id);
+        if (secretary != null) {
+            entityManager.remove(secretary);
+        }
+    }
+}

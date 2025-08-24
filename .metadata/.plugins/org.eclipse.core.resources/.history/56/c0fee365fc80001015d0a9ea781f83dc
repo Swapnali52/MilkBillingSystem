@@ -1,0 +1,36 @@
+package com.milkbilling.service;
+
+import java.util.List;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import com.milkbilling.dao.SecretaryDao;
+import com.milkbilling.model.Secretary;
+
+@Service
+public class SecretaryService {
+
+    @Autowired
+    private SecretaryDao secretaryDao;
+
+    public void saveSecretary(Secretary secretary) {
+        secretaryDao.saveSecretary(secretary);
+    }
+
+    public List<Secretary> getAllSecretaries() {
+        return secretaryDao.getAllSecretaries();
+    }
+
+    public Secretary getSecretaryById(int id) {
+        return secretaryDao.getSecretaryById(id);
+    }
+
+    public void updateSecretary(Secretary secretary) {
+        secretaryDao.updateSecretary(secretary);
+    }
+
+    public void deleteSecretary(int id) {
+        secretaryDao.deleteSecretary(id);
+    }
+}

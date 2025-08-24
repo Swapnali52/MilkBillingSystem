@@ -1,0 +1,5 @@
+package com.milkbilling.controller;
+
+public class RateTableController {
+
+}

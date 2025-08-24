@@ -1,0 +1,37 @@
+package com.milkbilling.model;
+
+public class Organization {
+	
+	private long code;
+	private String password;
+	
+	public long getCode() {
+		return code;
+	}
+	public void setCode(long code) {
+		this.code = code;
+	}
+	public String getPassword() {
+		return password;
+	}
+	public void setPassword(String password) {
+		this.password = password;
+	}
+	
+	@Override
+	public String toString() {
+		return "Organization [code=" + code + ", password=" + password + "]";
+	}
+	
+	public Organization(long code, String password) {
+		super();
+		this.code = code;
+		this.password = password;
+	}
+	
+	
+	
+	
+	
+
+}

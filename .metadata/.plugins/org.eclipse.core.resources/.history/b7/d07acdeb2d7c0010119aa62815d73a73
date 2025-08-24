@@ -1,0 +1,11 @@
+package com.milkbilling.model;
+
+
+public class Organization {
+	
+	private long code;
+	private String password;
+	
+	
+	
+	}
